@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор персонажей</title>
+    
+    <!-- ВНЕШНИЙ СТИЛЬ -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>🎮 Генератор персонажей</h1>
+        
+        <!-- Форма -->
+        <div class="form" id="characterForm">
+            <h2>Создать персонажа</h2>
+            
+            <div class="field">
+                <label for="charName">Имя:</label>
+                <input type="text" id="charName" placeholder="Введите имя">
+            </div>
+            
+            <div class="field">
+                <label for="charRace">Раса:</label>
+                <select id="charRace">
+                    <option value="Человек">🧑 Человек</option>
+                    <option value="Эльф">🧝 Эльф</option>
+                    <option value="Гном">⛏️ Гном</option>
+                    <option value="Орк">👹 Орк</option>
+                    <option value="Драконид">🐉 Драконид</option>
+                </select>
+            </div>
+            
+            <div class="field">
+                <label for="charClass">Класс:</label>
+                <select id="charClass">
+                    <option value="Воин">⚔️ Воин</option>
+                    <option value="Маг">🔮 Маг</option>
+                    <option value="Лучник">🏹 Лучник</option>
+                    <option value="Вор">🗡️ Вор</option>
+                    <option value="Паладин">🛡️ Паладин</option>
+                </select>
+            </div>
+            
+            <div class="field">
+                <label>Характеристики:</label>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <label for="statStr">Сила:</label>
+                        <input type="number" id="statStr" value="10" min="1" max="20">
+                    </div>
+                    <div class="stat-item">
+                        <label for="statDex">Ловкость:</label>
+                        <input type="number" id="statDex" value="10" min="1" max="20">
+                    </div>
+                    <div class="stat-item">
+                        <label for="statInt">Интеллект:</label>
+                        <input type="number" id="statInt" value="10" min="1" max="20">
+                    </div>
+                    <div class="stat-item">
+                        <label for="statWis">Мудрость:</label>
+                        <input type="number" id="statWis" value="10" min="1" max="20">
+                    </div>
+                    <div class="stat-item">
+                        <label for="statCon">Телосложение:</label>
+                        <input type="number" id="statCon" value="10" min="1" max="20">
+                    </div>
+                    <div class="stat-item">
+                        <label for="statCha">Харизма:</label>
+                        <input type="number" id="statCha" value="10" min="1" max="20">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="field">
+                <label>Аватар:</label>
+                <div class="avatar-grid">
+                    <div class="avatar-option" data-avatar="🧙">
+                        <span>🧙</span>
+                        <span>Маг</span>
+                    </div>
+                    <div class="avatar-option" data-avatar="⚔️">
+                        <span>⚔️</span>
+                        <span>Воин</span>
+                    </div>
+                    <div class="avatar-option" data-avatar="🏹">
+                        <span>🏹</span>
+                        <span>Лучник</span>
+                    </div>
+                    <div class="avatar-option" data-avatar="🗡️">
+                        <span>🗡️</span>
+                        <span>Вор</span>
+                    </div>
+                    <div class="avatar-option" data-avatar="🛡️">
+                        <span>🛡️</span>
+                        <span>Паладин</span>
+                    </div>
+                    <div class="avatar-option" data-avatar="🔮">
+                        <span>🔮</span>
+                        <span>Маг</span>
+                    </div>
+                    <div class="avatar-option" data-avatar="🐉">
+                        <span>🐉</span>
+                        <span>Дракон</span>
+                    </div>
+                    <div class="avatar-option" data-avatar="👹">
+                        <span>👹</span>
+                        <span>Орк</span>
+                    </div>
+                </div>
+                <input type="hidden" id="selectedAvatar" value="🧙">
+            </div>
+            
+            <button id="createBtn">✨ Создать персонажа</button>
+        </div>
+
+        <!-- Список персонажей -->
+        <div class="characters-section">
+            <h2>📋 Мои персонажи</h2>
+            <div id="charactersContainer"></div>
+        </div>
+    </div>
+
+    <!-- ВНЕШНИЙ СКРИПТ -->
+    <script src="script.js"></script>
+</body>
+</html>
